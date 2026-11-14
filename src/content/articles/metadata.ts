@@ -3,6 +3,41 @@ export type { ArticleMetadata } from '../../lib/articleMetadata';
 
 export const ARTICLES_METADATA: ArticleMetadata[] = [
   {
+    "id": "18",
+    "contentFile": "iec-62351-contramedidas-sistemas-eletricos.md",
+    "slug": "iec-62351-contramedidas-sistemas-eletricos",
+    "title": "Como escolher contramedidas de cibersegurança para sistemas elétricos",
+    "summary": "Como usar a IEC 62351-1 para escolher controles de confidencialidade, integridade, disponibilidade e não repúdio em projetos de sistemas elétricos.",
+    "date": "2026-11-14",
+    "readTime": "5 min de leitura",
+    "area": "Technical Standards",
+    "category": "standards",
+    "author": "Walter Rodrigues",
+    "sourceLanguage": "pt",
+    "translations": {
+      "en": {
+        "title": "How to choose cybersecurity countermeasures for power systems",
+        "summary": "How to use IEC 62351-1 to choose controls for confidentiality, integrity, availability, and non-repudiation in power system projects.",
+        "contentFile": "iec-62351-contramedidas-sistemas-eletricos.en.md"
+      },
+      "es": {
+        "title": "Cómo elegir contramedidas de ciberseguridad para sistemas eléctricos",
+        "summary": "Cómo usar la IEC 62351-1 para elegir controles de confidencialidad, integridad, disponibilidad y no repudio en proyectos de sistemas eléctricos.",
+        "contentFile": "iec-62351-contramedidas-sistemas-eletricos.es.md"
+      }
+    },
+    "published": true,
+    "views": 0,
+    "tags": [
+      "IEC 62351",
+      "OT Security",
+      "Power Systems",
+      "Substations",
+      "FACTS"
+    ],
+    "coverImage": "/images/articles/iec-62351-contramedidas-sistemas-eletricos-capa.png"
+  },
+  {
     "id": "17",
     "contentFile": "ataque-binance-licoes-ciberseguranca-ot.md",
     "slug": "ataque-binance-licoes-ciberseguranca-ot",
