@@ -3,6 +3,40 @@ export type { ArticleMetadata } from '../../lib/articleMetadata';
 
 export const ARTICLES_METADATA: ArticleMetadata[] = [
   {
+    "id": "19",
+    "contentFile": "iec-62351-como-ler-figuras-contramedidas.md",
+    "slug": "iec-62351-como-ler-figuras-contramedidas",
+    "title": "IEC 62351-1: como ler as figuras de contramedidas de segurança",
+    "summary": "Um guia de leitura das Figuras 3 a 7 da IEC 62351-1, com exemplos de como os controles técnicos e as práticas de gestão se relacionam em sistemas elétricos.",
+    "date": "2026-11-14",
+    "readTime": "4 min de leitura",
+    "area": "Technical Standards",
+    "category": "standards",
+    "author": "Walter Rodrigues",
+    "sourceLanguage": "pt",
+    "translations": {
+      "en": {
+        "title": "IEC 62351-1: how to read the security countermeasure diagrams",
+        "summary": "A guide to Figures 3 through 7 of IEC 62351-1, with examples of how technical controls and management practices relate in power systems.",
+        "contentFile": "iec-62351-como-ler-figuras-contramedidas.en.md"
+      },
+      "es": {
+        "title": "IEC 62351-1: cómo leer las figuras de contramedidas de seguridad",
+        "summary": "Una guía para leer las figuras 3 a 7 de la IEC 62351-1, con ejemplos de cómo se relacionan los controles técnicos y las prácticas de gestión en los sistemas eléctricos.",
+        "contentFile": "iec-62351-como-ler-figuras-contramedidas.es.md"
+      }
+    },
+    "published": true,
+    "views": 0,
+    "tags": [
+      "IEC 62351",
+      "OT Security",
+      "Power Systems",
+      "Security Countermeasures"
+    ],
+    "coverImage": "/images/articles/iec-62351-como-ler-figuras-contramedidas-capa.png"
+  },
+  {
     "id": "18",
     "contentFile": "iec-62351-contramedidas-sistemas-eletricos.md",
     "slug": "iec-62351-contramedidas-sistemas-eletricos",
