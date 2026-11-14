@@ -6,8 +6,8 @@ export const ARTICLES_METADATA: ArticleMetadata[] = [
     "id": "19",
     "contentFile": "iec-62351-como-ler-figuras-contramedidas.md",
     "slug": "iec-62351-como-ler-figuras-contramedidas",
-    "title": "IEC 62351-1: como ler as figuras de contramedidas de segurança",
-    "summary": "Um guia de leitura das Figuras 3 a 7 da IEC 62351-1, com exemplos de como os controles técnicos e as práticas de gestão se relacionam em sistemas elétricos.",
+    "title": "Como escolher contramedidas de cibersegurança para sistemas elétricos",
+    "summary": "Uma leitura da seção 5.3.6 da IEC 62351-1 sobre como combinar tecnologias e políticas de segurança conforme as necessidades e os limites operacionais de cada sistema.",
     "date": "2026-11-14",
     "readTime": "4 min de leitura",
     "area": "Technical Standards",
@@ -16,13 +16,13 @@ export const ARTICLES_METADATA: ArticleMetadata[] = [
     "sourceLanguage": "pt",
     "translations": {
       "en": {
-        "title": "IEC 62351-1: how to read the security countermeasure diagrams",
-        "summary": "A guide to Figures 3 through 7 of IEC 62351-1, with examples of how technical controls and management practices relate in power systems.",
+        "title": "How to choose cybersecurity countermeasures for power systems",
+        "summary": "A look at Section 5.3.6 of IEC 62351-1 on combining security technologies and policies to suit the needs and operational limits of each system.",
         "contentFile": "iec-62351-como-ler-figuras-contramedidas.en.md"
       },
       "es": {
-        "title": "IEC 62351-1: cómo leer las figuras de contramedidas de seguridad",
-        "summary": "Una guía para leer las figuras 3 a 7 de la IEC 62351-1, con ejemplos de cómo se relacionan los controles técnicos y las prácticas de gestión en los sistemas eléctricos.",
+        "title": "Cómo elegir contramedidas de ciberseguridad para sistemas eléctricos",
+        "summary": "Una lectura de la sección 5.3.6 de la IEC 62351-1 sobre cómo combinar tecnologías y políticas de seguridad según las necesidades y los límites operativos de cada sistema.",
         "contentFile": "iec-62351-como-ler-figuras-contramedidas.es.md"
       }
     },
