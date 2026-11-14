@@ -60,7 +60,7 @@ export const ARTICLES_METADATA: ArticleMetadata[] = [
         "contentFile": "iec-62351-contramedidas-sistemas-eletricos.es.md"
       }
     },
-    "published": true,
+    "published": false,
     "views": 0,
     "tags": [
       "IEC 62351",
@@ -133,7 +133,16 @@ export const ARTICLES_METADATA: ArticleMetadata[] = [
     },
     "published": true,
     "views": 0,
-    "tags": ["OT Security", "IEC 62443", "IEC 62351", "NIST SP 800-82", "NERC CIP", "Engenharia P&C", "Hardwired", "FACTS"],
+    "tags": [
+      "OT Security",
+      "IEC 62443",
+      "IEC 62351",
+      "NIST SP 800-82",
+      "NERC CIP",
+      "Engenharia P&C",
+      "Hardwired",
+      "FACTS"
+    ],
     "coverImage": "/images/articles/ciberseguranca-ot-dispositivos-avaliados-capa.png"
   },
   {
@@ -199,7 +208,13 @@ export const ARTICLES_METADATA: ArticleMetadata[] = [
     },
     "published": true,
     "views": 0,
-    "tags": ["Inteligência Artificial", "Frenos", "OT Security", "Attack Paths", "Sistemas elétricos"],
+    "tags": [
+      "Inteligência Artificial",
+      "Frenos",
+      "OT Security",
+      "Attack Paths",
+      "Sistemas elétricos"
+    ],
     "coverImage": "/images/articles/frenos-2026-ia-planejamento-ataques-ot-capa.png"
   },
   {
@@ -228,7 +243,14 @@ export const ARTICLES_METADATA: ArticleMetadata[] = [
     },
     "published": true,
     "views": 0,
-    "tags": ["IEC 62351", "OT Security", "Sistemas elétricos", "End-to-end", "HMI", "VPN"],
+    "tags": [
+      "IEC 62351",
+      "OT Security",
+      "Sistemas elétricos",
+      "End-to-end",
+      "HMI",
+      "VPN"
+    ],
     "coverImage": "/images/articles/iec-62351-1-seguranca-ponta-a-ponta-capa.png"
   },
   {
