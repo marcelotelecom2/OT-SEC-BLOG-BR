@@ -3,6 +3,40 @@ export type { ArticleMetadata } from '../../lib/articleMetadata';
 
 export const ARTICLES_METADATA: ArticleMetadata[] = [
   {
+    "id": "20",
+    "contentFile": "iec-62351-perimetros-dominios-seguranca.md",
+    "slug": "iec-62351-perimetros-dominios-seguranca",
+    "title": "5.3.7 Decomposing the security problem space",
+    "summary": "How physical perimeters, electronic perimeters and security domains help organize cybersecurity in power system operations.",
+    "date": "2026-11-29",
+    "readTime": "3 min de leitura",
+    "area": "Technical Standards",
+    "category": "standards",
+    "author": "International Electrotechnical Commission (IEC)",
+    "sourceLanguage": "en",
+    "translations": {
+      "pt": {
+        "title": "5.3.7 Como dividir o problema da segurança",
+        "summary": "Como perímetros físicos, perímetros eletrônicos e domínios de segurança ajudam a organizar a cibersegurança na operação de sistemas elétricos.",
+        "contentFile": "iec-62351-perimetros-dominios-seguranca.pt.md"
+      },
+      "es": {
+        "title": "5.3.7 Cómo dividir el problema de la seguridad",
+        "summary": "Cómo los perímetros físicos, los perímetros electrónicos y los dominios de seguridad ayudan a organizar la ciberseguridad en la operación de sistemas eléctricos.",
+        "contentFile": "iec-62351-perimetros-dominios-seguranca.es.md"
+      }
+    },
+    "published": true,
+    "views": 0,
+    "tags": [
+      "IEC 62351",
+      "OT Security",
+      "Power Systems",
+      "Security Perimeters"
+    ],
+    "coverImage": "/images/articles/iec-62351-perimetros-dominios-seguranca-capa.png"
+  },
+  {
     "id": "19",
     "contentFile": "iec-62351-como-ler-figuras-contramedidas.md",
     "slug": "iec-62351-como-ler-figuras-contramedidas",
